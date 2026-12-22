@@ -1,0 +1,10 @@
+# Volumes de dados do Docker
+app_data/
+db_data/
+
+# Ficheiros de ambiente e segredos
+.env
+*.env
+
+# Ficheiros do sistema
+.DS_Store
